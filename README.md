@@ -30,7 +30,7 @@
 
 ## 🚀 On launch
 
-Every time the game starts, a warning popup explains that the mod is unofficial and AI-assisted and lists the risks below. Click **OK** to keep launching.
+The first time the title screen opens, a Minecraft-style warning screen explains that the mod is unofficial and AI-assisted. Click **I understand** to get to the main menu.
 
 ## 📦 Install
 
@@ -40,15 +40,6 @@ Every time the game starts, a warning popup explains that the mod is unofficial 
 
 **Requires:** Minecraft 26.3 · Fabric Loader 0.18.4 or newer · client side only
 
-## ⚠️ Know the risks
-
-- **Your Essential account:** hosting and DMs run through Essential's servers, so the mod still signs in there. A modified client may go against Essential's terms and could get your Essential account restricted.
-- **Bugs:** it hasn't been fully tested. Crashes are possible.
-- **No updates:** it never updates itself. If Essential changes its servers, it may stop working.
-- **Leftover settings:** some toggles for removed features may still show up in Settings, but they do nothing.
-
-**Use it at your own risk.**
-
 ## 📥 Download
 
 Download Only The Essentials from its Modrinth page. This repository holds the project's license, changelog and logo; the mod file is only distributed through Modrinth.
@@ -56,6 +47,15 @@ Download Only The Essentials from its Modrinth page. This repository holds the p
 ## 📜 License
 
 See [LICENSE.md](LICENSE.md). In short: personal, non-commercial use only; no re-uploads, selling or modpacks without written permission from STL0o0; Essential's own terms still apply.
+
+## ⚠️ Know the risks
+
+- **Your Essential account:** hosting and DMs run through Essential's servers, so the mod still signs in there. A modified client may go against Essential's terms and could get your Essential account restricted.
+- **Bugs:** it hasn't been fully tested. Crashes are possible.
+- **No updates:** it never updates itself. If Essential changes its servers, it may stop working.
+- **Leftover settings:** some toggles for removed features may still show up in Settings, but they do nothing.
+
+**For personal use only. Use it at your own risk.**
 
 ---
 

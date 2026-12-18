@@ -1,3 +1,12 @@
+## Only The Essentials 1.0.1
+
+**Changed**
+- The launch warning is now an in-game, Minecraft-style screen instead of a Windows popup.
+- The warning no longer includes the "personal use only / at your own risk" line. That note is now at the bottom of the GitHub page.
+
+**Removed**
+- Deleted 38 leftover class files from the store, gifting, redeem codes, wardrobe, Discord, cosmetics, screenshots and tracking that nothing uses anymore.
+
 ## Only The Essentials 1.0.0
 
 First release, based on Essential 1.5.3 for Minecraft 26.3 (Fabric).
