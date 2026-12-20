@@ -4,7 +4,7 @@
 
 **Only the essentials, nothing else.** Host your world for friends and chat with them in DMs. That's it.
 
-> ⚠️ **Unofficial and AI-assisted.** This is a modified build of [Essential](https://essential.gg). It is **not** made, endorsed or supported by the Essential team, so please don't contact Essential support about it. It was modified with the help of AI (Claude by Anthropic) and has not been fully tested.
+> ⚠️ **Unofficial and AI-assisted.** This is a modified build of [Essential](https://essential.gg). It is **not** made, endorsed or supported by the Essential team, so please don't contact Essential support about it. It was modified with the help of AI (Claude by Anthropic)
 
 ---
 
@@ -46,17 +46,16 @@ Download Only The Essentials from its Modrinth page. This repository holds the p
 
 ## 📜 License
 
-See [LICENSE.md](LICENSE.md). In short: personal, non-commercial use only; no re-uploads, selling or modpacks without written permission from STL0o0; Essential's own terms still apply.
+See [LICENSE.md](LICENSE.md). In short: personal use only; no re-uploads, selling or without written permission from STL0o0; Essential's own terms still apply.
 
 ## ⚠️ Know the risks
 
 - **Your Essential account:** hosting and DMs run through Essential's servers, so the mod still signs in there. A modified client may go against Essential's terms and could get your Essential account restricted.
 - **Bugs:** it hasn't been fully tested. Crashes are possible.
 - **No updates:** it never updates itself. If Essential changes its servers, it may stop working.
-- **Leftover settings:** some toggles for removed features may still show up in Settings, but they do nothing.
 
-**For personal use only. Use it at your own risk.**
+**For personal use only.
 
 ---
 
-*Made by STL0o0 · Assisted by AI · Based on Essential 1.5.3 · Published with permission from the Essential team.*
+*Made by STL0o0 · Assisted by AI · Based on Essential 1.5.3*
